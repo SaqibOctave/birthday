@@ -46,12 +46,11 @@ function speakBirthdayWish() {
   window.speechSynthesis.cancel()
 
   const lines = [
-    'Happy Birthday Maiza!',
+    'Happy Birthday dear!',
     'Happy Birthday to you!',
     'Happy Birthday dear Maiza!',
     'Happy Birthday to you!',
-    'May all your dreams come true.',
-    'We love you so much, Maiza!',
+    'Wishing you joy, love, and laughter!',
   ]
 
   const speak = (text: string, delay: number) => {
@@ -190,7 +189,7 @@ export default function CakeCuttingScene({ onNext }: CakeCuttingSceneProps) {
                     ],
                   }}
                   transition={{ repeat: Infinity, duration: 2 }}
-                  className="pointer-events-auto font-playfair text-lg md:text-xl px-20 py-5 rounded-md cursor-pointer relative overflow-hidden"
+                  className="pointer-events-auto font-playfair text-lg md:text-xl px-14 py-5 rounded-2xl cursor-pointer relative overflow-hidden"
                   style={{
                     background: cutting
                       ? 'linear-gradient(135deg, rgba(120,80,100,0.7), rgba(80,50,120,0.7))'
@@ -247,7 +246,7 @@ export default function CakeCuttingScene({ onNext }: CakeCuttingSceneProps) {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 1.5 }}
                   onClick={onNext}
-                  className="pointer-events-auto font-playfair text-base md:text-lg px-10 py-4 rounded-full cursor-pointer"
+                  className="pointer-events-auto font-playfair text-base md:text-lg px-14 py-4 rounded-2xl cursor-pointer"
                   style={{
                     background: 'linear-gradient(135deg, rgba(183,110,121,0.9), rgba(107,63,160,0.9))',
                     border: '1px solid rgba(255,183,197,0.5)',

@@ -143,7 +143,7 @@ export default function BirthdayRevealScene({ onNext }: BirthdayRevealSceneProps
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={onNext}
-            className="font-playfair text-base md:text-lg pt-4 px-20 py-4 rounded cursor-pointer"
+            className="font-playfair text-base md:text-lg px-14 py-4 rounded-2xl cursor-pointer"
             style={{
               background: 'linear-gradient(135deg, rgba(183,110,121,0.9), rgba(107,63,160,0.9))',
               border: '1px solid rgba(255,183,197,0.5)',

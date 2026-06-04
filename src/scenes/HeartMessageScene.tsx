@@ -148,7 +148,7 @@ export default function HeartMessageScene({ onNext }: HeartMessageSceneProps) {
                 >
                   <button
                     onClick={() => setLetterOpen(false)}
-                    className="font-cormorant text-base px-6 py-2 rounded-full cursor-pointer"
+                    className="font-cormorant text-base px-8 py-2 rounded-xl cursor-pointer"
                     style={{
                       border: '1px solid rgba(255,183,197,0.3)',
                       color: 'rgba(255,183,197,0.7)',
@@ -159,7 +159,7 @@ export default function HeartMessageScene({ onNext }: HeartMessageSceneProps) {
                   </button>
                   <button
                     onClick={onNext}
-                    className="font-playfair text-base px-8 py-3 rounded-full cursor-pointer"
+                    className="font-playfair text-base px-12 py-3 rounded-2xl cursor-pointer"
                     style={{
                       background: 'linear-gradient(135deg, rgba(183,110,121,0.9), rgba(107,63,160,0.9))',
                       border: '1px solid rgba(255,183,197,0.5)',

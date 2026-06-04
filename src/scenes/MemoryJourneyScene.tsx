@@ -77,7 +77,7 @@ function MemoryCard({ memory, index }: { memory: typeof memories[0]; index: numb
       initial={{ opacity: 0, x: isLeft ? -50 : 50 }}
       animate={isInView ? { opacity: 1, x: 0 } : {}}
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-      className="glass rounded-3xl p-5 md:p-7 relative overflow-hidden w-full"
+      className="glass rounded p-5 md:p-7 relative overflow-hidden w-full"
       style={{
         background: `linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(${hexToRgb(memory.color)},0.13) 100%)`,
         border: `1px solid ${memory.color}45`,
@@ -90,7 +90,7 @@ function MemoryCard({ memory, index }: { memory: typeof memories[0]; index: numb
     >
       {/* Glow blob */}
       <div
-        className="absolute top-0 right-0 w-28 h-28 rounded-full pointer-events-none"
+        className="absolute top-0 right-0 w-28 h-28 rounded pointer-events-none"
         style={{
           background: `radial-gradient(circle, ${memory.color}50, transparent)`,
           transform: 'translate(30%, -30%)',
@@ -275,7 +275,7 @@ export default function MemoryJourneyScene({ onNext }: MemoryJourneySceneProps) 
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={onNext}
-            className="font-playfair text-base md:text-lg px-10 py-4 rounded-full cursor-pointer"
+            className="font-playfair text-base md:text-lg px-14 py-4 rounded-2xl cursor-pointer"
             style={{
               background: 'linear-gradient(135deg, rgba(183,110,121,0.9), rgba(107,63,160,0.9))',
               border: '1px solid rgba(255,183,197,0.5)',

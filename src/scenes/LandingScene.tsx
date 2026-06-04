@@ -67,7 +67,7 @@ export default function LandingScene({ onNext }: LandingSceneProps) {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={onNext}
-            className="pointer-events-auto font-playfair text-base md:text-lg px-10 py-4 rounded-full cursor-pointer"
+            className="pointer-events-auto font-playfair text-base md:text-lg px-14 py-4 rounded-2xl cursor-pointer"
             style={{
               background: 'linear-gradient(135deg, rgba(183,110,121,0.8), rgba(107,63,160,0.8))',
               border: '1px solid rgba(255,183,197,0.4)',

@@ -214,7 +214,7 @@ export default function FinalScene() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="mt-10 font-cormorant text-base px-8 py-3 rounded-full cursor-pointer"
+            className="mt-10 font-cormorant text-base px-12 py-3 rounded-2xl cursor-pointer"
             style={{
               border: '1px solid rgba(255,183,197,0.3)',
               color: 'rgba(255,183,197,0.8)',
